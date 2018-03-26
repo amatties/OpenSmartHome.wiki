@@ -1,4 +1,6 @@
+# Motivação/Jutificativa
 
-* Explorar outras tecnologias, linguagens e dispositivos.
+* Conhecimento prévio na área de automação e eletrônica fez com que surgisse o interesse em criar um sistema/ferramenta que abrejasse na prática essas tecnologias. 
+
+
  
-* Permitir que um usuário possa usar o sistema sem ter grande conhecimento na área. 
