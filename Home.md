@@ -8,11 +8,16 @@
 
 # Motivação/Jutificativa
 
-* Conhecimento prévio na área de automação e eletrônica fez com que surgisse o interesse em criar um sistema/ferramenta que abrejasse na prática essas tecnologias. 
+* Uma pesquisa rápida mostra que a um grande aumento em investimentos em Internet das Coisas (IoT) em vários segmentos,
+ um conhecimento prévio na área de automação e eletrônica fez com que surgisse o interesse em criar um sistema/ferramenta que utilize essa tecnologia na automação da casa e ou até outros lugares.
+
+
 
 # Objetivo geral
 
 * Desenvolver uma sistema que auxilie na automação da casa sem grandes custos nem conhecimento.
+
+
 
 # Objetivos específicos 
 
@@ -26,11 +31,14 @@
 
 # Requisitos funcionais
 
-* Permitir controle da iluminação.
-* Cadastro de dispositivos e funcionalidades.
+* Permitir acionamento e desligamento da iluminação.
+* Permitir controlar a luminosidade da iluminação.
+* Permitir agendar horários de funcionamento da iluminação.
+* Cadastro de cartões RFID para acesso de trancas.
 * Controle de trancas de portas.
 * Cadastro de usuários.
-* Cadastros de senhas e cartões de acesso.
+* Permissões de acessos e horários de acesso em trancas.
+* Cadastro de senhas para acesso em trancas.
 * Preferências de usuários.
 * Log do sistema.
 
@@ -51,8 +59,9 @@
 || Março | Abril | Maio | Junho  | Julho | 
 |---|---|---|---|---|---|
 |  Levantamento de requisitos | x | x |   |   |   |
-|   Testes |   | x | x | x | x |
-|  Sistema de cadastro de usuários |   | x | x | x | x |
-|  Sistema de de controle de luzes |   |   | x | x | x |
-|  Documentação |   | x | x | x | x |
+| Fazer  Testes |   | x | x | x | x |
+| Fazer Sistema de cadastro de usuários |   | x | x |  |   |
+| Fazer Sistema de de controle de luzes |   |   |  | x | x |
+| Fazer Sistema de de controle de trancas básico |   |  x | x |  |  |
+| Fazer Documentação |   | x | x | x | x |
 
