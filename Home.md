@@ -1,15 +1,15 @@
 #  Projeto de conclusão de curso
 
-* O tema do projeto é um sistema de automação da casa e suas funcionalidades utilizando o Arduino e plataformas similares.
+* O tema do projeto é um sistema para automação de casas utilizando uma plataforma de prototipagem eletrônica de código aberto como o Arduino ou plataformas similares.
 
 
-* Orientador:  [Gladimir Ceroni Catarino](https://github.com/gladimircc)
+* Orientador:  [Prof. Me. Gladimir Ceroni Catarino](https://github.com/gladimircc)
 
 
 # Motivação/Jutificativa
 
-* Uma pesquisa rápida mostra que a um grande aumento em investimentos em Internet das Coisas (IoT) em vários segmentos,
- um conhecimento prévio na área de automação e eletrônica fez com que surgisse o interesse em criar um sistema/ferramenta que utilize essa tecnologia na automação da casa e ou até outros lugares.
+* De acordo com um relatório divulgado pela empresa IDC Brasil, haverá, em 2018, um grande aumento em investimentos em Internet das Coisas (IoT) em vários segmentos. Segundo a IDC, o mercado de internet das coisas (IoT, na sigla em inglês) deve movimentar US$ 8 bilhões no Brasil neste ano de 2018.
+ Um conhecimento prévio na área de automação e eletrônica fez com que surgisse o interesse em criar um sistema/ferramenta que utilize essa tecnologia na automação da casa e ou até outros lugares.
 
 
 
@@ -32,15 +32,15 @@
 # Requisitos funcionais
 
 * Permitir acionamento e desligamento da iluminação.
-* Permitir controlar a luminosidade da iluminação.
+* Permitir controlar a intensidade da iluminação.
 * Permitir agendar horários de funcionamento da iluminação.
-* Cadastro de cartões RFID para acesso de trancas.
-* Controle de trancas de portas.
-* Cadastro de usuários.
-* Permissões de acessos e horários de acesso em trancas.
-* Cadastro de senhas para acesso em trancas.
-* Preferências de usuários.
-* Log do sistema.
+* Cadastrar de cartões RFID para acesso de trancas.
+* Controlar trancas de portas.
+* Cadastrar de usuários.
+* Gerenciar acessos e horários de acesso em trancas.
+* Cadastrar senhas para acesso em trancas.
+* Gerenciar preferências de usuários.
+* Gravar Log do sistema.
 
 
 # Requisitos não funcionais
