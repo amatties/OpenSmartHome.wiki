@@ -21,12 +21,18 @@
 
 # Objetivos específicos 
 
-* Explorar outras tecnologias, linguagens e dispositivos.
- 
-* Permitir que um usuário possa usar o sistema sem ter grande conhecimento na área. 
+* Criar um sistema de controle da iluminação.
 
-* Demonstrar na prática a maior parte das funcionalidades.
+* Criar um sistema de controle de trancas.
 
+* Criar um modulo web.
+
+* Criar uma aplicação android.
+
+* Criar um web service.
+
+* Implementar um sistema de controle de usuários e permissões.
+   
 
 
 # Requisitos funcionais
@@ -60,7 +66,9 @@
 |---|---|---|---|---|---|
 |  Levantamento de requisitos | x | x |   |   |   |
 | Fazer  Testes |   | x | x | x | x |
-| Fazer Sistema de cadastro de usuários |   | x | x |  |   |
+| Fazer Sistema de cadastro e controle de usuários|   | x | x |  |   |
+| Fazer o web service | x | x |   |  |   |
+| Fazer modulo de comunicação com Arduino | x | x |   |  |   |
 | Fazer Sistema de de controle de luzes |   |   |  | x | x |
 | Fazer Sistema de de controle de trancas básico |   |  x | x |  |  |
 | Fazer Documentação |   | x | x | x | x |
