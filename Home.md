@@ -8,7 +8,7 @@
 
 # Motivação/Jutificativa
 
-* De acordo com um relatório divulgado pela empresa IDC Brasil, haverá, em 2018, um grande aumento em investimentos em Internet das Coisas (IoT) em vários segmentos. Segundo a IDC, o mercado de internet das coisas (IoT, na sigla em inglês) deve movimentar US$ 8 bilhões no Brasil neste ano de 2018.
+* De acordo com um relatório divulgado pela empresa IDC Brasil, haverá, em 2018, um grande aumento em investimentos em Internet das Coisas (IoT) em vários segmentos. Segundo a IDC, o mercado de internet das coisas (IoT, na sigla em inglês) deve movimentar US$ 8 bilhões no Brasil neste ano de 2018. (fonte: [IDC Brasil](http://br.idclatin.com/releases/news.aspx?id=2275))
  Um conhecimento prévio na área de automação e eletrônica fez com que surgisse o interesse em criar um sistema/ferramenta que utilize essa tecnologia na automação da casa e ou até outros lugares.
 
 
