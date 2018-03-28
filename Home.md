@@ -15,7 +15,7 @@
 
 # Objetivo geral
 
-* Desenvolver uma sistema que auxilie na automação da casa sem grandes custos nem conhecimento.
+* Desenvolver uma sistema que auxilie na automação de uma casa sem que morador/proprietário tenha de fazer grandes investimentos financeiros e que não precise ter conhecimento de alguma linguagem de programação ou tecnologia.
 
 
 
