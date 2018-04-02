@@ -66,10 +66,12 @@
 |---|---|---|---|---|---|
 |  Levantamento de requisitos | x | x |   |   |   |
 | Fazer  Testes |   | x | x | x | x |
-| Fazer Sistema de cadastro e controle de usuários|   | x | x |  |   |
-| Fazer o web service | x | x |   |  |   |
-| Fazer modulo de comunicação com Arduino | x | x |   |  |   |
-| Fazer Sistema de de controle de luzes |   |   |  | x | x |
-| Fazer Sistema de de controle de trancas básico |   |  x | x |  |  |
+| Desenvolver Sistema de cadastro e controle de usuários|   | x | x |  |   |
+| Desenvolver o web service | x | x |   |  |   |
+| Desenvolver a aplicação movel(Android)|   | x | x | x |   |
+| Desenvolver o sistema web| x | x | x |  |   |
+| Desenvolver modulo de comunicação com Arduino | x | x |   |  |   |
+| Desenvolver Sistema de de controle de luzes |   |   |  | x | x |
+| Desenvolver Sistema de de controle de trancas básico |   |  x | x |  |  |
 | Fazer Documentação |   | x | x | x | x |
 
