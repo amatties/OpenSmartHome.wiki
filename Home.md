@@ -76,11 +76,11 @@
 
 # Tecnologias utilizadas
 
-[Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre.
+* [Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre.
 
-[Rasberry Pi](https://www.raspberrypi.org/) é uma série de pequenos computadores de placa única.
+* [Rasberry Pi](https://www.raspberrypi.org/) é uma série de pequenos computadores de placa única.
 
-[Android](https://www.android.com) é um sistema operacional (SO) baseado no núcleo Linux projetado principalmente para dispositivos móveis.
+* [Android](https://www.android.com) é um sistema operacional (SO) baseado no núcleo Linux projetado principalmente para dispositivos móveis.
 
 # Cronograma
 
