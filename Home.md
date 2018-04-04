@@ -15,7 +15,7 @@
 
 # Objetivo geral
 
-* Desenvolver uma sistema que auxilie na automação de uma casa sem que morador/proprietário tenha de fazer grandes investimentos financeiros e que não precise ter conhecimento de alguma linguagem de programação ou tecnologia.
+* Desenvolver um sistema que auxilie na automação de uma casa sem que morador/proprietário tenha de fazer grandes investimentos financeiros e que não precise ter conhecimento de alguma linguagem de programação ou tecnologia.
 
 
 
@@ -25,6 +25,14 @@
 
 * Criar um sistema de controle de trancas.
 
+* Monitoramento de energia elétrica.
+
+* Monitoramento do consumo de água.
+
+* Monitoramento de condições climáticas.
+
+* Cria um sistema que permita adicionar uma funcionalidade customizada.
+
 * Criar um modulo web.
 
 * Criar uma aplicação android.
@@ -32,21 +40,30 @@
 * Criar um web service.
 
 * Implementar um sistema de controle de usuários e permissões.
-   
+ 
+* Implementar o uso da plataforma Raspberry Pi como servidor da aplicação.
 
 
 # Requisitos funcionais
 
-* Permitir acionamento e desligamento da iluminação.
-* Permitir controlar a intensidade da iluminação.
-* Permitir agendar horários de funcionamento da iluminação.
-* Cadastrar de cartões RFID para acesso de trancas.
-* Controlar trancas de portas.
-* Cadastrar de usuários.
-* Gerenciar acessos e horários de acesso em trancas.
-* Cadastrar senhas para acesso em trancas.
-* Gerenciar preferências de usuários.
-* Gravar Log do sistema.
+* **RNF01 -**  Acionamento e desligamento da iluminação.
+* **RNF02 -**  Controlar a intensidade da iluminação.
+* **RNF03 -**  Agendar horários de funcionamento da iluminação.
+* **RNF04 -**  Cadastrar de cartões RFID para acesso de trancas.
+* **RNF05 -**  Controlar trancas de portas.
+* **RNF06 -**  Cadastrar de usuários.
+* **RNF07 -**  Gerenciar acessos e horários de acesso em trancas.
+* **RNF08 -**  Cadastrar senhas para acesso em trancas.
+* **RNF09 -**  Gerenciar preferências de usuários.
+* **RNF10 -**  Gravar Log do sistema.
+* **RNF11 -**  Gerar gráficos do consumo de energia.
+* **RNF12 -**  Mostrar consumo de energia em tempo real.
+* **RNF13 -**  Gerar gráficos do consumo de água.
+* **RNF14 -**  Mostrar fluxo do consumo de água atual.
+* **RNF15 -**  Permitir monitoramento das condições climáticas.
+* **RNF16 -**  Cadastrar um dispositivo customizado.
+* **RNF17 -**  Controlar m dispositivo customizado
+ 
 
 
 # Requisitos não funcionais
@@ -57,21 +74,31 @@
 * Usar hardware de fácil aquisição e acesso.
 * Tutoriais de uso na documentação.
 
+# Tecnologias utilizadas
 
+[Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre.
+
+[Rasberry Pi](https://www.raspberrypi.org/) é uma série de pequenos computadores de placa única.
+
+[Android](https://www.android.com) é um sistema operacional (SO) baseado no núcleo Linux projetado principalmente para dispositivos móveis.
 
 # Cronograma
 
 
-|| Março | Abril | Maio | Junho  | Julho | 
-|---|---|---|---|---|---|
-|  Levantamento de requisitos | x | x |   |   |   |
-| Fazer  Testes |   | x | x | x | x |
-| Desenvolver Sistema de cadastro e controle de usuários|   | x | x |  |   |
-| Desenvolver o web service | x | x |   |  |   |
-| Desenvolver a aplicação movel(Android)|   | x | x | x |   |
-| Desenvolver o sistema web| x | x | x |  |   |
-| Desenvolver modulo de comunicação com Arduino | x | x |   |  |   |
-| Desenvolver Sistema de de controle de luzes |   |   |  | x | x |
-| Desenvolver Sistema de de controle de trancas básico |   |  x | x |  |  |
-| Fazer Documentação |   | x | x | x | x |
+|| Março | Abril | Maio | Junho  | Julho | Agosto | Setembro | Outubro | Novembro | Dezembro |
+|---|---|---|---|---|---|---|---|---|---|---|
+|  Levantamento de requisitos | x | x |   |   |   |   |   |   |   |   |
+| Fazer  Testes |   | x | x | x | x |   |   |   |   |   |
+| Desenvolver Sistema de cadastro e controle de usuários|   | x | x |  |   |   |   |   |   |   |
+| Desenvolver o web service | x | x |   |  |   |   |   |   |   |   |
+| Desenvolver a aplicação movel(Android)|   | x | x | x | x | x | x | x | x |   |
+| Desenvolver o sistema web| x | x | x |  |   |   |   |   |   |   |
+| Desenvolver módulo de comunicação com Arduino | x | x |   |  |   |   |   |   |   |   |
+| Desenvolver Sistema de controle de luzes |   |   |  | x | x |   |   |   |   |   |
+| Desenvolver Sistema de controle de trancas  |   |  x | x |  |  |   |   |   |   |   |
+| Desenvolver Sistema de monitoramento de consumo de energia |   |   |   |  |  | x | x |   |   |   |
+| Desenvolver Sistema de monitoramento de consumo de água |   |  x | x |  |  |   | x | x |   |   |
+| Desenvolver Sistema de monitoramento de condições climáticas |   |   |   |  |  |   |   | x | x |   |
+| Implementar o uso da plataforma Raspberry Pi como servidor |   |   |   |  |  | x | x| x |   |   |
+| Fazer Documentação |   | x | x | x | x | x | x | x | x | x |
 
