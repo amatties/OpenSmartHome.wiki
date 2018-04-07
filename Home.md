@@ -1,7 +1,10 @@
+# **Open Smart Home**
+
 #  Projeto de conclusão de curso
 
 * O tema do projeto é um sistema para automação de casas utilizando uma plataforma de prototipagem eletrônica de código aberto como o Arduino ou plataformas similares.
 
+* Autor:  [Alberto Matties](https://github.com/amatties)
 
 * Orientador:  [Prof. Me. Gladimir Ceroni Catarino](https://github.com/gladimircc)
 
@@ -21,23 +24,23 @@
 
 # Objetivos específicos 
 
-* Criar um sistema de controle da iluminação.
+* Desenvolver um sistema de controle da iluminação.
 
-* Criar um sistema de controle de trancas.
+* Desenvolver um sistema de controle de trancas.
 
-* Monitoramento de energia elétrica.
+* Desenvolver um sistema de monitoramento de energia elétrica.
 
-* Monitoramento do consumo de água.
+* Desenvolver um sistema de Monitoramento do consumo de água.
 
-* Monitoramento de condições climáticas.
+* Desenvolver um sistema de Monitoramento de condições climáticas.
 
-* Cria um sistema que permita adicionar uma funcionalidade customizada.
+* Desenvolver um sistema que permita adicionar uma funcionalidade customizada.
 
-* Criar um modulo web.
+* Desenvolver um modulo web.
 
-* Criar uma aplicação android.
+* Desenvolver uma aplicação android.
 
-* Criar um web service.
+* Desenvolver um web service.
 
 * Implementar um sistema de controle de usuários e permissões.
  
@@ -62,7 +65,7 @@
 * **RNF14 -**  Mostrar fluxo do consumo de água atual.
 * **RNF15 -**  Permitir monitoramento das condições climáticas.
 * **RNF16 -**  Cadastrar um dispositivo customizado.
-* **RNF17 -**  Controlar m dispositivo customizado
+* **RNF17 -**  Controlar um dispositivo customizado
  
 
 
