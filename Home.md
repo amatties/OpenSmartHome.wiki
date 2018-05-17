@@ -85,6 +85,21 @@
 
 * [Android](https://www.android.com) é um sistema operacional (SO) baseado no núcleo Linux projetado principalmente para dispositivos móveis.
 
+# Diagramas de casos de uso
+
+## Geral
+![Diagrama Geral](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/geral.jpg)
+
+## Controle de Usuários
+![Controle de Usuários](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/usuario.jpg)
+## Controle de Trancas
+![Controle de Trancas](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/trancas.jpg)
+## Controle de Iluminação
+![Controle de Iluminação](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/iluminacao.jpg)
+## Controle de Dispositivos Costumizados
+![Controle de Dispositivos Costumizados](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/custom.jpg)
+## Monitoração 
+![Monitoração](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/monitor.jpg)
 # Cronograma
 
 
