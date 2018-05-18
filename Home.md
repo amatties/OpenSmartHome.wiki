@@ -78,12 +78,23 @@
 * Tutoriais de uso na documentação.
 
 # Tecnologias utilizadas
-
+## Hardware
 * [Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre.
+
+![Arduino Uno](https://github.com/amatties/OpenSmartHome/blob/master/imagens/arduino.jpg)
 
 * [Rasberry Pi](https://www.raspberrypi.org/) é uma série de pequenos computadores de placa única.
 
-* [Android](https://www.android.com) é um sistema operacional (SO) baseado no núcleo Linux projetado principalmente para dispositivos móveis.
+![Raraspberry pi 3](https://github.com/amatties/OpenSmartHome/blob/master/imagens/raspberry.jpg)
+
+
+* [ESP 8266](https://www.espressif.com/en/support/explore/get-started/esp8266/getting-started-guide) O módulo WiFi ESP8266 é um SOC com protocolo TCP/IP integrado que consegue dar a qualquer microcontrolador acesso a sua rede WiFi.
+
+![ESP8266](https://github.com/amatties/OpenSmartHome/blob/master/imagens/esp.jpg)
+ 
+## Software
+* [Android](https://www.android.com) é um sistema operacional (SO) baseado no núcleo Linux projetado principalmente 
+para dispositivos móveis.
 
 # Diagramas de casos de uso
 
