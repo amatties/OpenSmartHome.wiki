@@ -27,6 +27,7 @@ A estrutura do sistema se apresenta da seguinte forma, um servidor que hospedar�
 Através do sistema WEB será possível cadastrar usuários e dispositivos, e gerenciar os mesmos, haverá também aplicativo móvel que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um web service.
 
 
+
  ![Topologia](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/Diagrama2.png) 
 
 
