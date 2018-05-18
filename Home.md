@@ -22,9 +22,9 @@
 
 # Introdução
 
-A estrutura do sistema se apresenta da seguinte forma, um servidor que hospedará um sistema WEB que se comunicará através de uma rede de dados sem fios com módulos(nós) que teram funcionalidades especificas como controlar luzes, portas e outros dispositivos.
+A estrutura do sistema se apresenta da seguinte forma, um servidor que hospedará um sistema WEB que se comunicará através de uma rede de dados sem fios com módulos(nós) que terão funcionalidades especificas como controlar luzes, portas e outros dispositivos.
 
-Através do sistema WEB será possível cadastrar usuários e dispositivos, e gerênciar os mesmos, haverá também aplicativo movél que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um web service.
+Através do sistema WEB será possível cadastrar usuários e dispositivos, e gerenciar os mesmos, haverá também aplicativo móvel que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um web service.
 
 
  ![Topologia](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/Diagrama2.png) 
@@ -93,16 +93,28 @@ Através do sistema WEB será possível cadastrar usuários e dispositivos, e ge
 
 # Tecnologias utilizadas
 ## Hardware
-* [Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre.
+###  [Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre.
+
+* Características:
+* Controlador: Atmel AVR de 8 bits 16Mhz.
+* RAM: 2KB.
 
 ![Arduino Uno](https://github.com/amatties/OpenSmartHome/blob/master/imagens/arduino.jpg)
 
-* [Rasberry Pi](https://www.raspberrypi.org/) é uma série de pequenos computadores de placa única.
+###  [Rasberry Pi](https://www.raspberrypi.org/) é uma série de pequenos computadores de placa única.
+
+* Características:
+* CPU: ARM Cortex-A7 quadcore de 900 MHz.
+* RAM: 1GB.
 
 ![Raraspberry pi 3](https://github.com/amatties/OpenSmartHome/blob/master/imagens/raspberry.jpg)
 
 
-* [ESP 8266](https://www.espressif.com/en/support/explore/get-started/esp8266/getting-started-guide) O módulo WiFi ESP8266 é um SOC com protocolo TCP/IP integrado que consegue dar a qualquer microcontrolador acesso a sua rede WiFi.
+###  [ESP 8266](https://www.espressif.com/en/support/explore/get-started/esp8266/getting-started-guide) O módulo ESP8266 é um SOC(System on Chip) com protocolo TCP/IP integrado que consegue dar a qualquer microcontrolador acesso a uma rede WiFi.
+
+* Características:
+* Controlador: Xtensa LX106 32 bits 80MHz.
+* RAM: 32KB
 
 ![ESP8266](https://github.com/amatties/OpenSmartHome/blob/master/imagens/esp.jpg)
  
@@ -117,7 +129,7 @@ Através do sistema WEB será possível cadastrar usuários e dispositivos, e ge
 * **Arduino IDE** - desenvolvimento das aplicações em **C++** para os microcontroladores.
 
 
-
+* **MySQL** - Sistema de gerenciamento de banco de dados escolhido.
 
 
 # Diagramas de casos de uso
