@@ -1,6 +1,6 @@
 # **Open Smart Home**
 
-#  Projeto de conclusão de curso
+#  Introdução
 
 * O tema do projeto é um sistema para automação de casas utilizando uma plataforma de prototipagem eletrônica de código aberto como o Arduino ou plataformas similares.
 
@@ -20,13 +20,15 @@
 
 * Desenvolver um sistema que auxilie na automação de uma casa sem que morador/proprietário tenha de fazer grandes investimentos financeiros e que não precise ter conhecimento de alguma linguagem de programação ou tecnologia.
 
-# Introdução
+# Funcionamento
 
 A estrutura do sistema se apresenta da seguinte forma, um servidor que hospedará um sistema WEB que se comunicará através de uma rede de dados sem fios com módulos(nós) que terão funcionalidades especificas como controlar luzes, portas e outros dispositivos.
 
 Através do sistema WEB será possível cadastrar usuários e dispositivos, e gerenciar os mesmos, haverá também aplicativo móvel que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um web service.
 
+* Diretório onde está sendo desenvolvida a aplicação Android: [Open Smart Home Mobile](https://github.com/amatties/OpenSmartHomeMobile)
 
+* Abaixo um diagrama exemplificado a topologia do sistema.
 
  ![Topologia](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/Diagrama2.png) 
 
