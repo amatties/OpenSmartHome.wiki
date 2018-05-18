@@ -110,7 +110,7 @@ Através do sistema WEB será possível cadastrar usuários e dispositivos, e ge
 ![Raraspberry pi 3](https://github.com/amatties/OpenSmartHome/blob/master/imagens/raspberry.jpg)
 
 
-###  [ESP 8266](https://www.espressif.com/en/support/explore/get-started/esp8266/getting-started-guide) O módulo ESP8266 é um SOC(System on Chip) com protocolo TCP/IP integrado que consegue dar a qualquer microcontrolador acesso a uma rede WiFi.
+###  [ESP 8266](https://www.espressif.com/en/support/explore/get-started/esp8266/getting-started-guide) é um SOC(System on Chip) com protocolo TCP/IP integrado que consegue dar a qualquer microcontrolador acesso a uma rede WiFi.
 
 * Características:
 * Controlador: Xtensa LX106 32 bits 80MHz.
