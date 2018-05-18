@@ -100,6 +100,13 @@
 ![Controle de Dispositivos Costumizados](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/custom.jpg)
 ## Monitoração 
 ![Monitoração](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/monitor.jpg)
+
+
+# Diagrama ER
+![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/open.png)
+
+
+
 # Cronograma
 
 
