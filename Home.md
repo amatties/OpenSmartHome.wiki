@@ -103,8 +103,23 @@
 
 
 # Diagrama ER
-![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/open.png)
 
+![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/open.png)
+## Descrição das Tabelas:
+
+* **users / password_resets** - Sistema de usuários.
+
+* **lock_system** - Sistema de trancas onde são armazenados dados como nome e status.
+
+* **log** - Log do sistema onde todas as ações são registardas.
+
+* **devices / devices_as_device_type / device_type** - Tabelas do sistema de dispositivos costumizados e luzes.
+
+* **wheater** - Armazena dados do sistema de monitoração das condições climáticas da casa.
+
+* **energy** - Armazena dados sobre o consumo de energia.
+
+* **water** - Armazena dados sobre o consumo de água. 
 
 
 # Cronograma
