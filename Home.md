@@ -20,6 +20,20 @@
 
 * Desenvolver um sistema que auxilie na automação de uma casa sem que morador/proprietário tenha de fazer grandes investimentos financeiros e que não precise ter conhecimento de alguma linguagem de programação ou tecnologia.
 
+# Introdução
+
+A estrutura do sistema se apresenta da seguinte forma, um servidor que hospedará um sistema WEB que se comunicará através de uma rede de dados sem fios com módulos(nós) que teram funcionalidades especificas como controlar luzes, portas e outros dispositivos.
+
+Através do sistema WEB será possível cadastrar usuários e dispositivos, e gerênciar os mesmos, haverá também aplicativo movél que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um web service.
+
+
+ ![Topologia](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/Diagrama2.png) 
+
+
+
+
+
+
 
 
 # Objetivos específicos 
@@ -93,8 +107,18 @@
 ![ESP8266](https://github.com/amatties/OpenSmartHome/blob/master/imagens/esp.jpg)
  
 ## Software
-* [Android](https://www.android.com) é um sistema operacional (SO) baseado no núcleo Linux projetado principalmente 
-para dispositivos móveis.
+
+* **NetBeans** - desenvolvimento dos códigos da aplicação WEB nas linguegens **PHP** e **JavaScript** utilizando o framework **Laravel**.
+
+
+* **Android Studio** - desenvolvimento da aplicação movél utilizando a linguagem **Java**.
+
+
+* **Arduino IDE** - desenvolvimento das aplicações em **C++** para os microcontroladores.
+
+
+
+
 
 # Diagramas de casos de uso
 
