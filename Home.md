@@ -24,7 +24,7 @@
 
 A estrutura do sistema se apresenta da seguinte forma, um servidor que hospedará um sistema WEB que se comunicará através de uma rede de dados sem fios com módulos(nós) que terão funcionalidades especificas como controlar luzes, portas e outros dispositivos.
 
-Através do sistema WEB será possível cadastrar usuários e dispositivos, e gerenciar os mesmos, haverá também aplicativo móvel que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um web service.
+Através de um sistema WEB será possível cadastrar usuários e dispositivos, e gerenciar os mesmos, haverá também aplicativo móvel que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um web service.
 
 * Diretório onde está sendo desenvolvida a aplicação Android: [Open Smart Home Mobile](https://github.com/amatties/OpenSmartHomeMobile)
 
