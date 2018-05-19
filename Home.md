@@ -170,19 +170,25 @@ Através de um sistema WEB será possível cadastrar usuários e dispositivos, e
 * RAM: 32KB
 
 ![ESP8266](https://github.com/amatties/OpenSmartHome/blob/master/imagens/esp.jpg)
+
+###  [RFID-RC522](https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf) é módulo de [RFID](https://pt.wikipedia.org/wiki/Identifica%C3%A7%C3%A3o_por_radiofrequ%C3%AAncia) usa o CI de fabricação Philips MFRC522 de frequencia de operação de 13,56MHz, desenvolvido para aplicações de escrita e leitura sem contato de cartões.
+
+
+![RFID-RC522](https://github.com/amatties/OpenSmartHome/blob/master/imagens/rfid.jpg)
+
  
 ## Software
 
-* **NetBeans** - desenvolvimento dos códigos da aplicação WEB nas linguegens **PHP** e **JavaScript** utilizando o framework **Laravel**.
+* [**NetBeans**](https://netbeans.org) - desenvolvimento dos códigos da aplicação WEB nas linguegens [**PHP**](www.php.net) e [**JavaScript**](https://www.javascript.com) utilizando o framework [**Laravel**](https://laravel.com).
 
 
-* **Android Studio** - desenvolvimento da aplicação movél utilizando a linguagem **Java**.
+* [**Android Studio**](https://developer.android.com/studio/) - desenvolvimento da aplicação movél utilizando a linguagem [**Java**](https://www.oracle.com/br/java/index.html).
 
 
-* **Arduino IDE** - desenvolvimento das aplicações em **C++** para os microcontroladores.
+* [**Arduino IDE**](https://www.arduino.cc/) - desenvolvimento das aplicações em [**C++**](https://pt.wikipedia.org/wiki/C%2B%2B) para os microcontroladores.
 
 
-* **MySQL** - Sistema de gerenciamento de banco de dados escolhido.
+* [**MySQL**](https://www.mysql.com) - Sistema de gerenciamento de banco de dados escolhido.
 
 
 # Diagramas de casos de uso
