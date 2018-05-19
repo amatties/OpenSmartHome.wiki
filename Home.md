@@ -66,23 +66,73 @@ Através de um sistema WEB será possível cadastrar usuários e dispositivos, e
 
 # Requisitos funcionais
 
-* **RNF01 -**  Acionamento e desligamento da iluminação.
+* **RNF01 -**  Acionamento e desligamento da iluminação. 
+
+  Permite ligar ou desligar a iluminação apartir do sistema web ou Android.
+
 * **RNF02 -**  Controlar a intensidade da iluminação.
+
+  Permite controlar a intensidade da iluminação.
+
 * **RNF03 -**  Agendar horários de funcionamento da iluminação.
+  
+  Permite agendar um horário e ou data para o funcionamento da iluminação.
+
 * **RNF04 -**  Cadastrar de cartões RFID para acesso de trancas.
+  
+  Permite que as trancas possam ser abertas utilizando um cartão RFid.
+
 * **RNF05 -**  Controlar trancas de portas.
+  
+  Permite abrir as trancas apartir do sistema web ou Android.  
+
 * **RNF06 -**  Cadastrar de usuários.
+
+  Permite cadastrar usuérios no sistema.
+
 * **RNF07 -**  Gerenciar acessos e horários de acesso em trancas.
+
+  Permite que as as tracas só possam ser acessadas por determinados usuários e em determinados horários.
+
 * **RNF08 -**  Cadastrar senhas para acesso em trancas.
+
+   Permite cadastrar uma senha para acessoa tranca caso ela possua teclado numérico. 
+
 * **RNF09 -**  Gerenciar preferências de usuários.
+
+   Permite que o usuário possa suas preferências na aplicação Android.
+
 * **RNF10 -**  Gravar Log do sistema.
+
+  Permite que o sistema faça resgistro de todas ações executadas no sistema.
+
 * **RNF11 -**  Gerar gráficos do consumo de energia.
+
+   Permite que o usuário possa monitorar o consumo de energia da casa durante um período.
+
 * **RNF12 -**  Mostrar consumo de energia em tempo real.
+
+    Permite visualizar o valor do consumo de energia atual.
+
 * **RNF13 -**  Gerar gráficos do consumo de água.
+
+   Permite que o usuário possa monitorar o consumo de água da casa durante um período.
+
 * **RNF14 -**  Mostrar fluxo do consumo de água atual.
+
+   Permite visualizar o valor do consumo de água atual.
+
 * **RNF15 -**  Permitir monitoramento das condições climáticas.
+
+   Permite que sejam visualizados valores de dados como temperatura, umidade e pressão barométrica.
+
 * **RNF16 -**  Cadastrar um dispositivo customizado.
-* **RNF17 -**  Controlar um dispositivo customizado
+
+  Permite adicionar um disposito qualquer que possa ser controlado de maneira simples como apenas ligar ou desligar.
+
+
+
+ 
  
 
 
