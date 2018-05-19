@@ -1,4 +1,7 @@
-# **Open Smart Home**
+![logo senac](https://github.com/amatties/OpenSmartHome/blob/master/imagens/logo_senac.png)
+
+# Titulo 
+## **Open Smart Home**
 
 #  Introdução
 
