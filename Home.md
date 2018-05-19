@@ -28,7 +28,7 @@ Através de um sistema WEB será possível cadastrar usuários e dispositivos, e
 
 * Diretório onde está sendo desenvolvida a aplicação Android: [Open Smart Home Mobile](https://github.com/amatties/OpenSmartHomeMobile)
 
-* Abaixo um diagrama exemplificado a topologia do sistema.
+* Abaixo um diagrama exemplificando a topologia do sistema.
 
  ![Topologia](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/Diagrama2.png) 
 
