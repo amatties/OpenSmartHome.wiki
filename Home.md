@@ -56,28 +56,26 @@ A seguir serão demosntrados alguns sistemas similares:
 ------
 * [**ThingsBoard**](https://thingsboard.io/)
 
-![thingsboard](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thingsboard.png)
-
 O **ThingsBoard** é uma plataforma de IoT de código aberto para coleta de dados, processamento, visualização e gerenciamento de dispositivos.
 
+![thingsboard](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thingsboard.png)
 
 ------
 
 * [**thinger.io**](https://thinger.io/)
 
-![thinger](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thinger.png)
-
 O **thinger.io** é uma plataforma de código aberto com caracteristicas de gerenciamento similares a outros sistemas do genero, o uso é gratis apenas para um numero limitado de dispositivos e suporte diferenciado.
+
+![thinger](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thinger.png)
 
 ------
 
 
 * [**Windows 10 IoT**](https://docs.microsoft.com/en-us/windows/iot-core/windows-iot)
 
-![win10](https://github.com/amatties/OpenSmartHome/blob/master/imagens/win10.png)
-
 **Windows IoT Core Dashboard** é um aplicativo oficial da Microsoft desenvolvido para ser uma plataforma de controle de dispositivos Iot, ele é gratuito.
 
+![win10](https://github.com/amatties/OpenSmartHome/blob/master/imagens/win10.png)
 
 ------
 
