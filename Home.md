@@ -37,8 +37,36 @@ Através de um sistema WEB será possível cadastrar usuários e dispositivos, e
 
 
 
+# Comunicação
+
+Como funciona a troca de mensagens entre os **nós** e o **servidor**.
+
+O protocolo que será utilizado é o **MQTT**.
+
+Para os dispositivos de Internet das Coisas **(IoT)**, a conexão com a Internet é um requisito. A conexão com a Internet permite que os dispositivos trabalhem entre si e com serviços de backend. O protocolo de rede subjacente da Internet é o **TCP/IP**. Desenvolvido com base na pilha **TCP/IP**, o **MQTT** (Message Queue Telemetry Transport) tornou-se o padrão para comunicações de **IoT**.  
+
+O protocolo leve permite a implementação em hardware de dispositivo altamente restringido e em redes de largura da banda limitada e de alta latência. 
+
+ 
+# Sistemas similares
+
+Uma rápida pesquisa nas ferramentas de busca mostra que existem diversas ferramentas e aplicações similares, algumas gratuitas outras pagas e com diversas funcionalidades. 
+
+A seguir serão demosntrados alguns sistemas similares:
+
+[**ThingsBoard**](https://thingsboard.io/)
+
+O **ThingsBoard** é uma plataforma de IoT de código aberto para coleta de dados, processamento, visualização e gerenciamento de dispositivos.
 
 
+[**thinger.io**](https://thinger.io/)
+
+O **thinger.io** é uma plataforma de código aberto com caracteristicas de gerenciamento similares a outros sistemas do genero, o uso é gratis apenas para um numero limitado de dispositivos e suporte diferenciado.
+
+
+[**Windows 10 IoT**](https://docs.microsoft.com/en-us/windows/iot-core/windows-iot)
+
+**Windows IoT Core Dashboard** é um aplicativo oficial da Microsoft desenvolvido para ser uma plataforma de controle de dispositivos Iot, ele é gratuito.
 
 
 
@@ -68,6 +96,8 @@ Através de um sistema WEB será possível cadastrar usuários e dispositivos, e
 
 
 # Requisitos funcionais
+
+A seguir serão apresentados os requisitos funcionais:
 
 * **RNF01 -**  Acionamento e desligamento da iluminação. 
 
@@ -141,6 +171,8 @@ Através de um sistema WEB será possível cadastrar usuários e dispositivos, e
 
 # Requisitos não funcionais
 
+A seguir serão apresentados os requisitos não funcionais:
+
 * Controle a Distância.
 * Aplicação deve ser distribuída.
 * Deve utilizar plataformas Open Source.
@@ -193,6 +225,7 @@ Através de um sistema WEB será possível cadastrar usuários e dispositivos, e
 
 * [**MySQL**](https://www.mysql.com) - Sistema de gerenciamento de banco de dados escolhido.
 
+* [**MQTT**](http://mqtt.org/) - O MQTT é um protocolo de conectividade máquina a máquina (M2M) / Internet das Coisas.
 
 # Diagramas de casos de uso
 
