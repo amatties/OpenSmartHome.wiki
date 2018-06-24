@@ -47,37 +47,8 @@ Para os dispositivos de Internet das Coisas **(IoT)**, a conexão com a Internet
 
 O protocolo leve permite a implementação em hardware de dispositivo altamente restringido e em redes de largura da banda limitada e de alta latência. 
 
- 
-# Sistemas similares
+  
 
-* Uma rápida pesquisa nas ferramentas de busca mostra que existem diversas ferramentas e aplicações similares, algumas gratuitas outras pagas e com diversas funcionalidades. 
-
-A seguir serão demosntrados alguns sistemas similares:
-------
-* [**ThingsBoard**](https://thingsboard.io/)
-
-O **ThingsBoard** é uma plataforma de IoT de código aberto para coleta de dados, processamento, visualização e gerenciamento de dispositivos.
-
-![thingsboard](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thingsboard.png)
-
-------
-
-* [**thinger.io**](https://thinger.io/)
-
-O **thinger.io** é uma plataforma de código aberto com caracteristicas de gerenciamento similares a outros sistemas do genero, o uso é gratis apenas para um numero limitado de dispositivos e suporte diferenciado.
-
-![thinger](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thinger.png)
-
-------
-
-
-* [**Windows 10 IoT**](https://docs.microsoft.com/en-us/windows/iot-core/windows-iot)
-
-**Windows IoT Core Dashboard** é um aplicativo oficial da Microsoft desenvolvido para ser uma plataforma de controle de dispositivos Iot, ele é gratuito.
-
-![win10](https://github.com/amatties/OpenSmartHome/blob/master/imagens/win10.png)
-
-------
 
 # Objetivos específicos 
 
@@ -274,6 +245,37 @@ A seguir serão apresentados os requisitos não funcionais:
 * **energy** - Armazena dados sobre o consumo de energia.
 
 * **water** - Armazena dados sobre o consumo de água. 
+
+# Sistemas similares
+
+* Uma rápida pesquisa nas ferramentas de busca mostra que existem diversas ferramentas e aplicações similares, algumas gratuitas outras pagas e com diversas funcionalidades. 
+
+A seguir serão demosntrados alguns sistemas similares:
+------
+* [**ThingsBoard**](https://thingsboard.io/)
+
+O **ThingsBoard** é uma plataforma de IoT de código aberto para coleta de dados, processamento, visualização e gerenciamento de dispositivos.
+
+![thingsboard](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thingsboard.png)
+
+------
+
+* [**thinger.io**](https://thinger.io/)
+
+O **thinger.io** é uma plataforma de código aberto com caracteristicas de gerenciamento similares a outros sistemas do genero, o uso é gratis apenas para um numero limitado de dispositivos e suporte diferenciado.
+
+![thinger](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thinger.png)
+
+------
+
+
+* [**Windows 10 IoT**](https://docs.microsoft.com/en-us/windows/iot-core/windows-iot)
+
+**Windows IoT Core Dashboard** é um aplicativo oficial da Microsoft desenvolvido para ser uma plataforma de controle de dispositivos Iot, ele é gratuito.
+
+![win10](https://github.com/amatties/OpenSmartHome/blob/master/imagens/win10.png)
+
+------
 
 
 # Cronograma
