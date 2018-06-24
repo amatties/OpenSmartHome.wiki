@@ -50,25 +50,36 @@ O protocolo leve permite a implementação em hardware de dispositivo altamente 
  
 # Sistemas similares
 
-Uma rápida pesquisa nas ferramentas de busca mostra que existem diversas ferramentas e aplicações similares, algumas gratuitas outras pagas e com diversas funcionalidades. 
+* Uma rápida pesquisa nas ferramentas de busca mostra que existem diversas ferramentas e aplicações similares, algumas gratuitas outras pagas e com diversas funcionalidades. 
 
 A seguir serão demosntrados alguns sistemas similares:
+------
+* [**ThingsBoard**](https://thingsboard.io/)
 
-[**ThingsBoard**](https://thingsboard.io/)
+![thingsboard](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thingsboard.png)
 
 O **ThingsBoard** é uma plataforma de IoT de código aberto para coleta de dados, processamento, visualização e gerenciamento de dispositivos.
 
 
-[**thinger.io**](https://thinger.io/)
+------
+
+* [**thinger.io**](https://thinger.io/)
+
+![thinger](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thinger.png)
 
 O **thinger.io** é uma plataforma de código aberto com caracteristicas de gerenciamento similares a outros sistemas do genero, o uso é gratis apenas para um numero limitado de dispositivos e suporte diferenciado.
 
+------
 
-[**Windows 10 IoT**](https://docs.microsoft.com/en-us/windows/iot-core/windows-iot)
+
+* [**Windows 10 IoT**](https://docs.microsoft.com/en-us/windows/iot-core/windows-iot)
+
+![win10](https://github.com/amatties/OpenSmartHome/blob/master/imagens/win10.png)
 
 **Windows IoT Core Dashboard** é um aplicativo oficial da Microsoft desenvolvido para ser uma plataforma de controle de dispositivos Iot, ele é gratuito.
 
 
+------
 
 # Objetivos específicos 
 
@@ -195,6 +206,7 @@ A seguir serão apresentados os requisitos não funcionais:
 * CPU: ARM Cortex-A7 quadcore de 900 MHz.
 * RAM: 1GB.
 
+
 ![Raraspberry pi 3](https://github.com/amatties/OpenSmartHome/blob/master/imagens/raspberry.jpg)
 
 
@@ -214,18 +226,20 @@ A seguir serão apresentados os requisitos não funcionais:
  
 ## Software
 
-* [**NetBeans**](https://netbeans.org) - desenvolvimento dos códigos da aplicação WEB nas linguegens [**PHP**](www.php.net) e [**JavaScript**](https://www.javascript.com) utilizando o framework [**Laravel**](https://laravel.com).
+* [**NetBeans**](https://netbeans.org) - desenvolvimento dos códigos da aplicação WEB nas linguegens [**PHP**](www.php.net) e [**JavaScript**](https://www.javascript.com) Utilizando o framework [**Laravel**](https://laravel.com).
 
 
-* [**Android Studio**](https://developer.android.com/studio/) - desenvolvimento da aplicação movél utilizando a linguagem [**Java**](https://www.oracle.com/br/java/index.html).
+* [**Android Studio**](https://developer.android.com/studio/) - Desenvolvimento da aplicação movél utilizando a linguagem [**Java**](https://www.oracle.com/br/java/index.html).
 
 
-* [**Arduino IDE**](https://www.arduino.cc/) - desenvolvimento das aplicações em [**C++**](https://pt.wikipedia.org/wiki/C%2B%2B) para os microcontroladores.
+* [**Arduino IDE**](https://www.arduino.cc/) - Desenvolvimento das aplicações em [**C++**](https://pt.wikipedia.org/wiki/C%2B%2B) para os microcontroladores.
 
 
 * [**MySQL**](https://www.mysql.com) - Sistema de gerenciamento de banco de dados escolhido.
 
 * [**MQTT**](http://mqtt.org/) - O MQTT é um protocolo de conectividade máquina a máquina (M2M) / Internet das Coisas.
+
+* [**Raspbian**](https://www.raspbian.org/) - Raspbian é um sistema operacional livre baseado no Debian otimizado para o hardware Raspberry Pi.
 
 # Diagramas de casos de uso
 
