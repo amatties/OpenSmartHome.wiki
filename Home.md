@@ -12,9 +12,9 @@
 * Orientador:  [Prof. Me. Gladimir Ceroni Catarino](https://github.com/gladimircc)
 
 
-# Motivação/Jutificativa
+# Motivação/Justificativa
 
-* De acordo com um relatório divulgado pela empresa IDC Brasil, haverá, em 2018, um grande aumento em investimentos em Internet das Coisas (IoT) em vários segmentos. Segundo a IDC, o mercado de internet das coisas (IoT, na sigla em inglês) deve movimentar US$ 8 bilhões no Brasil neste ano de 2018. (fonte: [IDC Brasil](http://br.idclatin.com/releases/news.aspx?id=2275))
+* De acordo com um relatório divulgado pela empresa IDC Brasil, haverá, em 2018, um grande aumento em investimentos em Internet das Coisas (IoT) em vários segmentos. Segundo a IDC, o mercado de internet das coisas (IoT, na sigla em inglês) deve movimentar US$ 8 bilhões no Brasil neste ano de 2018. (fonte: [IDC Brasil](http://br.idclatin.com/releases/news.aspx?id=2275)).
  Um conhecimento prévio na área de automação e eletrônica fez com que surgisse o interesse em criar um sistema/ferramenta que utilize essa tecnologia na automação da casa e ou até outros lugares.
 
 
@@ -25,9 +25,9 @@
 
 # Funcionamento
 
-A estrutura do sistema se apresenta da seguinte forma, um servidor que hospedará um sistema WEB que se comunicará através de uma rede de dados sem fios com módulos(nós) que terão funcionalidades especificas como controlar luzes, portas e outros dispositivos.
+A estrutura do sistema se apresenta da seguinte forma, um servidor que hospedará um sistema _web_ que se comunicará através de uma rede de dados sem fios com módulos(nós) que terão funcionalidades especificas como controlar luzes, portas e outros dispositivos.
 
-Através de um sistema WEB será possível cadastrar usuários e dispositivos, e gerenciar os mesmos, haverá também aplicativo móvel que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um web service.
+Através de um sistema _web_ será possível cadastrar usuários e dispositivos, e gerenciar os mesmos, haverá também aplicativo móvel que funcionará no sistema Android que poderá controlar os dispositivos que foram cadastrados através de um _web service_.
 
 * Diretório onde está sendo desenvolvida a aplicação Android: [Open Smart Home Mobile](https://github.com/amatties/OpenSmartHomeMobile)
 
@@ -43,9 +43,9 @@ Como funciona a troca de mensagens entre os **nós** e o **servidor**.
 
 O protocolo que será utilizado é o **MQTT**.
 
-Para os dispositivos de Internet das Coisas **(IoT)**, a conexão com a Internet é um requisito. A conexão com a Internet permite que os dispositivos trabalhem entre si e com serviços de backend. O protocolo de rede subjacente da Internet é o **TCP/IP**. Desenvolvido com base na pilha **TCP/IP**, o **MQTT** (Message Queue Telemetry Transport) tornou-se o padrão para comunicações de **IoT**.  
+Para os dispositivos de Internet das Coisas **(IoT)**, a conexão com a Internet é um requisito. A conexão com a Internet permite que os dispositivos trabalhem entre si e com serviços de _backend_. O protocolo de rede subjacente da Internet é o **TCP/IP**. Desenvolvido com base na pilha **TCP/IP**, o **MQTT** (_Message Queue Telemetry Transport_) tornou-se o padrão para comunicações de **IoT**.  
 
-O protocolo leve permite a implementação em hardware de dispositivo altamente restringido e em redes de largura da banda limitada e de alta latência. 
+O protocolo leve permite a implementação em _hardware_ de dispositivo altamente restringido e em redes de largura da banda limitada e de alta latência. 
 
   
 
@@ -64,11 +64,11 @@ O protocolo leve permite a implementação em hardware de dispositivo altamente 
 
 * Desenvolver um sistema que permita adicionar uma funcionalidade customizada.
 
-* Desenvolver um modulo web.
+* Desenvolver um modulo _web_.
 
-* Desenvolver uma aplicação android.
+* Desenvolver uma aplicação Android.
 
-* Desenvolver um web service.
+* Desenvolver um _web service_.
 
 * Implementar um sistema de controle de usuários e permissões.
  
@@ -81,7 +81,7 @@ A seguir serão apresentados os requisitos funcionais:
 
 * **RNF01 -**  Acionamento e desligamento da iluminação. 
 
-  Permite ligar ou desligar a iluminação apartir do sistema web ou Android.
+  Permite ligar ou desligar a iluminação a partir do sistema web ou Android.
 
 * **RNF02 -**  Controlar a intensidade da iluminação.
 
@@ -97,15 +97,15 @@ A seguir serão apresentados os requisitos funcionais:
 
 * **RNF05 -**  Controlar trancas de portas.
   
-  Permite abrir as trancas apartir do sistema web ou Android.  
+  Permite abrir as trancas a partir do sistema web ou Android.  
 
 * **RNF06 -**  Cadastrar de usuários.
 
-  Permite cadastrar usuérios no sistema.
+  Permite cadastrar usuários no sistema.
 
 * **RNF07 -**  Gerenciar acessos e horários de acesso em trancas.
 
-  Permite que as as tracas só possam ser acessadas por determinados usuários e em determinados horários.
+  Permite que as as trancas só possam ser acessadas por determinados usuários e em determinados horários.
 
 * **RNF08 -**  Cadastrar senhas para acesso em trancas.
 
@@ -117,7 +117,7 @@ A seguir serão apresentados os requisitos funcionais:
 
 * **RNF10 -**  Gravar Log do sistema.
 
-  Permite que o sistema faça resgistro de todas ações executadas no sistema.
+  Permite que o sistema faça registro de todas ações executadas no sistema.
 
 * **RNF11 -**  Gerar gráficos do consumo de energia.
 
@@ -187,7 +187,7 @@ A seguir serão apresentados os requisitos não funcionais:
 
 ![ESP8266](https://github.com/amatties/OpenSmartHome/blob/master/imagens/esp.jpg)
 
-###  [RFID-RC522](https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf) é módulo de [RFID](https://pt.wikipedia.org/wiki/Identifica%C3%A7%C3%A3o_por_radiofrequ%C3%AAncia) usa o CI de fabricação Philips MFRC522 de frequencia de operação de 13,56MHz, desenvolvido para aplicações de escrita e leitura sem contato de cartões.
+###  [RFID-RC522](https://www.nxp.com/docs/en/data-sheet/MFRC522.pdf) é módulo de [RFID](https://pt.wikipedia.org/wiki/Identifica%C3%A7%C3%A3o_por_radiofrequ%C3%AAncia) usa o CI de fabricação Philips MFRC522 de frequência de operação de 13,56MHz, desenvolvido para aplicações de escrita e leitura sem contato de cartões.
 
 
 ![RFID-RC522](https://github.com/amatties/OpenSmartHome/blob/master/imagens/rfid.jpg)
@@ -195,10 +195,10 @@ A seguir serão apresentados os requisitos não funcionais:
  
 ## Software
 
-* [**NetBeans**](https://netbeans.org) - desenvolvimento dos códigos da aplicação WEB nas linguegens [**PHP**](www.php.net) e [**JavaScript**](https://www.javascript.com) Utilizando o framework [**Laravel**](https://laravel.com).
+* [**NetBeans**](https://netbeans.org) - desenvolvimento dos códigos da aplicação _web_ nas linguagens [**PHP**](www.php.net) e [**JavaScript**](https://www.javascript.com) Utilizando o _framework _[**Laravel**](https://laravel.com).
 
 
-* [**Android Studio**](https://developer.android.com/studio/) - Desenvolvimento da aplicação movél utilizando a linguagem [**Java**](https://www.oracle.com/br/java/index.html).
+* [**Android Studio**](https://developer.android.com/studio/) - Desenvolvimento da aplicação móvel utilizando a linguagem [**Java**](https://www.oracle.com/br/java/index.html).
 
 
 * [**Arduino IDE**](https://www.arduino.cc/) - Desenvolvimento das aplicações em [**C++**](https://pt.wikipedia.org/wiki/C%2B%2B) para os microcontroladores.
@@ -221,7 +221,7 @@ A seguir serão apresentados os requisitos não funcionais:
 ![Controle de Trancas](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/trancas.jpg)
 ## Controle de Iluminação
 ![Controle de Iluminação](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/iluminacao.jpg)
-## Controle de Dispositivos Costumizados
+## Controle de Dispositivos Custumizados
 ![Controle de Dispositivos Costumizados](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/custom.jpg)
 ## Monitoração 
 ![Monitoração](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/monitor.jpg)
@@ -236,7 +236,7 @@ A seguir serão apresentados os requisitos não funcionais:
 
 * **lock_system** - Sistema de trancas onde são armazenados dados como nome e status.
 
-* **log** - Log do sistema onde todas as ações são registardas.
+* **log** - Log do sistema onde todas as ações são registradas.
 
 * **devices / devices_as_device_type / device_type** - Tabelas do sistema de dispositivos costumizados e luzes.
 
@@ -250,7 +250,7 @@ A seguir serão apresentados os requisitos não funcionais:
 
 * Uma rápida pesquisa nas ferramentas de busca mostra que existem diversas ferramentas e aplicações similares, algumas gratuitas outras pagas e com diversas funcionalidades. 
 
-A seguir serão demosntrados alguns sistemas similares:
+A seguir serão demonstrados alguns sistemas similares:
 ------
 * [**ThingsBoard**](https://thingsboard.io/)
 
@@ -262,7 +262,7 @@ O **ThingsBoard** é uma plataforma de IoT de código aberto para coleta de dado
 
 * [**thinger.io**](https://thinger.io/)
 
-O **thinger.io** é uma plataforma de código aberto com caracteristicas de gerenciamento similares a outros sistemas do genero, o uso é gratis apenas para um numero limitado de dispositivos e suporte diferenciado.
+O **thinger.io** é uma plataforma de código aberto com características de gerenciamento similares a outros sistemas do gênero, o uso é grátis apenas para um número limitado de dispositivos e suporte diferenciado.
 
 ![thinger](https://github.com/amatties/OpenSmartHome/blob/master/imagens/thinger.png)
 
@@ -271,7 +271,7 @@ O **thinger.io** é uma plataforma de código aberto com caracteristicas de gere
 
 * [**Windows 10 IoT**](https://docs.microsoft.com/en-us/windows/iot-core/windows-iot)
 
-**Windows IoT Core Dashboard** é um aplicativo oficial da Microsoft desenvolvido para ser uma plataforma de controle de dispositivos Iot, ele é gratuito.
+**Windows IoT Core Dashboard** é um aplicativo oficial da Microsoft desenvolvido para ser uma plataforma de controle de dispositivos IoT, ele é gratuito.
 
 ![win10](https://github.com/amatties/OpenSmartHome/blob/master/imagens/win10.png)
 
