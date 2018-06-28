@@ -226,6 +226,20 @@ A seguir serão apresentados os requisitos não funcionais:
 ## Monitoração 
 ![Monitoração](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/monitor.jpg)
 
+# Cadastros implementados
+Abaixo serão demonstrados os cadastros implementados.
+
+## Tópicos
+
+
+## Dispositivos
+
+
+## Usuários
+
+
+## Agendamentos
+
 
 # Diagrama ER
 
