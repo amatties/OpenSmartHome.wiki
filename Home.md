@@ -243,22 +243,26 @@ Abaixo serão demonstrados os cadastros implementados.
 
 # Diagrama ER
 
-![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/open.png)
+![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/NovoER.JPG)
 ## Descrição das Tabelas:
 
 * **users / password_resets** - Sistema de usuários.
 
-* **lock_system** - Sistema de trancas onde são armazenados dados como nome e status.
+* **lock** - Sistema de trancas onde são armazenados dados como nome e status.
 
 * **log** - Log do sistema onde todas as ações são registradas.
 
-* **devices / devices_as_device_type / device_type** - Tabelas do sistema de dispositivos costumizados e luzes.
+* **devices** - Tabela do sistema de dispositivos costumizados.
 
-* **wheater** - Armazena dados do sistema de monitoração das condições climáticas da casa.
+* **lights** - Tabela do sistema de iluminação.
 
-* **energy** - Armazena dados sobre o consumo de energia.
+* **modules** - Tabela onde são armazenados os módulos cadastrados.
 
-* **water** - Armazena dados sobre o consumo de água. 
+* **sensor / sensor_data** - Sistema de sensores e dados de sensores.
+
+* **schedules** - Sistema agendamentos.
+
+
 
 # Sistemas similares
 
