@@ -195,7 +195,7 @@ A seguir serão apresentados os requisitos não funcionais:
  
 ## Software
 
-* [**NetBeans**](https://netbeans.org) - desenvolvimento dos códigos da aplicação _web_ nas linguagens [**PHP**](www.php.net) e [**JavaScript**](https://www.javascript.com) Utilizando o _framework _[**Laravel**](https://laravel.com).
+* [**NetBeans**](https://netbeans.org) - desenvolvimento dos códigos da aplicação _web_ nas linguagens [**PHP**](www.php.net) e [**JavaScript**](https://www.javascript.com) Utilizando o _framework_ [**Laravel**](https://laravel.com).
 
 
 * [**Android Studio**](https://developer.android.com/studio/) - Desenvolvimento da aplicação móvel utilizando a linguagem [**Java**](https://www.oracle.com/br/java/index.html).
