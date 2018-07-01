@@ -229,18 +229,31 @@ A seguir serão apresentados os requisitos não funcionais:
 # Cadastros implementados
 Abaixo serão demonstrados os cadastros implementados.
 
-## Tópicos
+## Módulos
+### Tela abaixo mostra a lista de módulos cadastrados.
+
+Os módulos(nós) tem como atributos como pub_topic e sub_topic que são dados utilizados no protocolo MQTT.  
+
+![Lista módulos cadastrados](https://github.com/amatties/OpenSmartHome/blob/master/imagens/tela_modulos.JPG)
 
 
 ## Dispositivos
+### Tela abaixo mostra a lista de dispositivos cadastrados.
 
+Para se adicionar um dispositivo é necessário ter pelo menos um módulo cadastrado.
+
+![Tela dispositivos](https://github.com/amatties/OpenSmartHome/blob/master/imagens/tela_dispositivos.JPG)
+
+## Luzes
+### Tela abaixo mostra lista de luzes cadastradas.
+
+Para se adicionar uma iluminação é necessário ter pelo menos um módulo cadastrado.
+
+![Tela Iluminação](https://github.com/amatties/OpenSmartHome/blob/master/imagens/tela_iluminacao.JPG)
 
 ## Usuários
-
-
-## Agendamentos
-
-
+### Tela abaixo mostra o cadastro de usuários.
+![Tela cadastro de usuários](https://github.com/amatties/OpenSmartHome/blob/master/imagens/tela_cadastro_usuarios.JPG)
 # Diagrama ER
 
 ![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/NovoER.JPG)
