@@ -52,6 +52,8 @@ O protocolo leve permite a implementação em _hardware_ de dispositivo altament
 
 # Objetivos específicos 
 
+Abaixo serão descritos os objetivos específicos.
+
 * Desenvolver um sistema de controle da iluminação.
 
 * Desenvolver um sistema de controle de trancas.
@@ -160,6 +162,9 @@ A seguir serão apresentados os requisitos não funcionais:
 * Tutoriais de uso na documentação.
 
 # Tecnologias utilizadas
+
+A seguir serão demonstradas as tecnologias utilizadas. 
+
 ## Hardware
 ###  [Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre.
 
@@ -212,6 +217,8 @@ A seguir serão apresentados os requisitos não funcionais:
 
 # Diagramas de casos de uso
 
+A seguir serão apresentados os diagramas de casos de uso.
+
 ## Geral
 ![Diagrama Geral](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/geral.jpg)
 
@@ -254,7 +261,10 @@ Para se adicionar uma iluminação é necessário ter pelo menos um módulo cada
 ## Usuários
 ### Tela abaixo mostra o cadastro de usuários.
 ![Tela cadastro de usuários](https://github.com/amatties/OpenSmartHome/blob/master/imagens/tela_cadastro_usuarios.JPG)
+
 # Diagrama ER
+
+A seguir será apresentado o diagrama ER. 
 
 ![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/NovoER.JPG)
 ## Descrição das Tabelas:
@@ -279,9 +289,11 @@ Para se adicionar uma iluminação é necessário ter pelo menos um módulo cada
 
 # Sistemas similares
 
+
+
 * Uma rápida pesquisa nas ferramentas de busca mostra que existem diversas ferramentas e aplicações similares, algumas gratuitas outras pagas e com diversas funcionalidades. 
 
-A seguir serão demonstrados alguns sistemas similares:
+A seguir serão demonstrados alguns sistemas similares
 ------
 * [**ThingsBoard**](https://thingsboard.io/)
 
