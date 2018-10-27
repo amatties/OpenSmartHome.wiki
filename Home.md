@@ -335,11 +335,11 @@ O **thinger.io** é uma plataforma de código aberto com características de ger
 | Desenvolver módulo de comunicação com Arduino |   |   | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |  |   |   |       
 | Desenvolver Sistema de controle de luzes |   |   |  | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |   |   |   |   |
 | Desenvolver Sistema de controle de trancas  |   |  :white_check_mark: | :white_check_mark: | :white_check_mark: |  |   |   |   |   |   |
-| Desenvolver Sistema de monitoramento de consumo de energia |   |   |   |  |  | :white_check_mark: | :black_square_button: |   |   |   |
-| Desenvolver Sistema de monitoramento de consumo de água |   |   |   |  |  |   | :black_square_button: | :black_square_button: |   |   |
-| Desenvolver Sistema de monitoramento de condições climáticas |   |   |   |  |  |   |   | :black_square_button: | :black_square_button: |   |
-| Implementar o uso da plataforma Raspberry Pi como servidor |   |   |   |  |  | :white_check_mark: | :black_square_button: | :black_square_button: |   |   |
-| Fazer Documentação |   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :black_square_button: | :black_square_button: | :black_square_button: | :black_square_button: |
+| Desenvolver Sistema de monitoramento de consumo de energia |   |   |   |  |  | :white_check_mark: | :white_check_mark: |   |   |   |
+| Desenvolver Sistema de monitoramento de consumo de água |   |   |   |  |  |   | :white_check_mark: | :white_check_mark: |   |   |
+| Desenvolver Sistema de monitoramento de condições climáticas |   |   |   |  |  |   |   | :white_check_mark: | :white_check_mark: |   |
+| Implementar o uso da plataforma Raspberry Pi como servidor |   |   |   |  |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |   |
+| Fazer Documentação |   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :black_square_button: | :black_square_button: |
 
 ##  Legenda
 
