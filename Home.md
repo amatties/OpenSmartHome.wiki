@@ -34,7 +34,7 @@ Através de um sistema _web_ será possível cadastrar usuários e dispositivos,
 
 * Abaixo um diagrama exemplificando a topologia do sistema.
 
- ![Topologia](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/Diagrama2.png) 
+ ![Topologia](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/top.png) 
 
 
 
@@ -221,18 +221,9 @@ A seguir serão demonstradas as tecnologias utilizadas.
 A seguir serão apresentados os diagramas de casos de uso.
 
 ## Geral
-![Diagrama Geral](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/geral.jpg)
+![Diagrama Geral](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/casos.png)
 
-## Controle de Usuários
-![Controle de Usuários](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/usuario.jpg)
-## Controle de Trancas
-![Controle de Trancas](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/trancas.jpg)
-## Controle de Iluminação
-![Controle de Iluminação](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/iluminacao.jpg)
-## Controle de Dispositivos Custumizados
-![Controle de Dispositivos Costumizados](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/custom.jpg)
-## Monitoração 
-![Monitoração](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/monitor.jpg)
+
 
 # Cadastros implementados
 Abaixo serão demonstrados os cadastros implementados.
@@ -267,7 +258,7 @@ Para se adicionar uma iluminação é necessário ter pelo menos um módulo cada
 
 A seguir será apresentado o diagrama ER. 
 
-![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/NovoER.JPG)
+![Diagrama ER](https://github.com/amatties/OpenSmartHome/blob/master/diagramas/er.png)
 ## Descrição das Tabelas:
 
 * **users / password_resets** - Sistema de usuários.
@@ -330,8 +321,8 @@ O **thinger.io** é uma plataforma de código aberto com características de ger
 |  Levantamento de requisitos | :white_check_mark: | :white_check_mark: |   |   |   |   |   |   |   |   |
 | Fazer  Testes |   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |   |   |   |   |
 | Desenvolver Sistema de cadastro e controle de usuários|   | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |   |   |   |   |   |
-| Desenvolver o web service |   |   | :white_check_mark:   | :white_check_mark:  | :heavy_exclamation_mark:  |   |   |   |   |   |
-| Desenvolver a aplicação movel(Android)|   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :heavy_exclamation_mark: | :heavy_exclamation_mark: | :black_square_button: | :black_square_button: | :black_square_button: |   |
+| Desenvolver o web service |   |   | :white_check_mark:   | :white_check_mark:  | :white_check_mark:  |   |   |   |   |   |
+| Desenvolver a aplicação movel(Android)|   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |
 | Desenvolver o sistema web| :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |   |   |   |   |   |   |
 | Desenvolver módulo de comunicação com Arduino |   |   | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |  |   |   |       
 | Desenvolver Sistema de controle de luzes |   |   |  | :white_check_mark: | :white_check_mark: |  :white_check_mark:  |   |   |   |   |
@@ -340,7 +331,7 @@ O **thinger.io** é uma plataforma de código aberto com características de ger
 | Desenvolver Sistema de monitoramento de consumo de água |   |   |   |  |  |   | :white_check_mark: | :white_check_mark: |   |   |
 | Desenvolver Sistema de monitoramento de condições climáticas |   |   |   |  |  |   |   | :white_check_mark: | :white_check_mark: |   |
 | Implementar o uso da plataforma Raspberry Pi como servidor |   |   |   |  |  | :white_check_mark: | :white_check_mark: | :white_check_mark: |   |   |
-| Fazer Documentação |   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :black_square_button: | :black_square_button: |
+| Fazer Documentação |   | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: | :white_check_mark: |
 
 ##  Legenda
 
